@@ -1,22 +1,22 @@
 {
   "systemVersion": "0.5.24",
-  "systemUrl": "https://u860111.gamer.free/netkvm/ssi/netkvm-mini-both-0.5.24.bin",
-  "systemHash": "8039dbc956ab943c41ba510b06df6ae68ecfb3e867f2984c5052f56d4902dede",
+  "systemUrl": "https://u860111.github.io/netkvm/netkvm-mini-both-0.5.24.bin",
+  "systemHash": "71cc1eaa44d291a2b7c60db2d36a9384a9c344004ce229c76f6875321492c557",
   "variants": {
     "wifi": {
       "systemVersion": "0.5.24",
-      "systemUrl": "https://u860111.gamer.free/netkvm/ssi/netkvm-mini-wifi-0.5.24.bin",
-      "systemHash": "6662083c3815f2bb2a328c61c1c0429d206459c363f7fe2285a19622f0f334b0"
+      "systemUrl": "https://u860111.github.io/netkvm/netkvm-mini-wifi-0.5.24.bin",
+      "systemHash": "f74e31707287bd5e7bd818820fda6d2b9ff0f6fecc79c79895718c288c594ff4"
     },
     "ethernet": {
       "systemVersion": "0.5.24",
-      "systemUrl": "https://u860111.gamer.free/netkvm/ssi/netkvm-mini-ethernet-0.5.24.bin",
-      "systemHash": "20242fa4580c873ad16837d3e8b1d5a94b834e2ad43443df9ec33a311d3e0ca3"
+      "systemUrl": "https://u860111.github.io/netkvm/netkvm-mini-ethernet-0.5.24.bin",
+      "systemHash": "efd7f264efdec7c34b3be233caac910ff9d12cbf983ccbada49210f96ec135ed"
     },
     "both": {
       "systemVersion": "0.5.24",
-      "systemUrl": "https://u860111.gamer.free/netkvm/ssi/netkvm-mini-both-0.5.24.bin",
-      "systemHash": "8039dbc956ab943c41ba510b06df6ae68ecfb3e867f2984c5052f56d4902dede"
+      "systemUrl": "https://u860111.github.io/netkvm/netkvm-mini-both-0.5.24.bin",
+      "systemHash": "71cc1eaa44d291a2b7c60db2d36a9384a9c344004ce229c76f6875321492c557"
     }
   }
 }
