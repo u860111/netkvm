@@ -3,20 +3,20 @@
     "wifi": {
       "systemVersion": "0.5.25",
       "systemUrl": "https://u860111.github.io/netkvm/netkvm-mini-wifi-0.5.25.bin",
-      "systemHash": "27dcbe6a2d430cbcd0392ad3ba10588c32fbe4d107bd819defd6bbc55d24034e"
+      "systemHash": "20542d421dffc6e2c46911be1008ab8a8b1fff7adacf5056cda958ff4e5a1b6b"
     },
     "ethernet": {
       "systemVersion": "0.5.25",
       "systemUrl": "https://u860111.github.io/netkvm/netkvm-mini-ethernet-0.5.25.bin",
-      "systemHash": "fe08abe54774a3b14bc67fa22e6b5899dd1ecd7143870682ba04811ecbfb4a76"
+      "systemHash": "107af2f4fc36fbc115aaadf2d0994206261aebfa82427d366ee45ef0a1d69dcd"
     },
     "both": {
       "systemVersion": "0.5.25",
       "systemUrl": "https://u860111.github.io/netkvm/netkvm-mini-both-0.5.25.bin",
-      "systemHash": "f7d4a2195065ef89597c3c68b5ec60a8c796b82c74359a07af2abfa975708749"
+      "systemHash": "fd30d2d5f925b8abd69bfb27bb2fbfa341e85cc01c0ba16882108bbe5ad47930"
     }
   },
   "systemVersion": "0.5.25",
   "systemUrl": "https://u860111.github.io/netkvm/netkvm-mini-both-0.5.25.bin",
-  "systemHash": "f7d4a2195065ef89597c3c68b5ec60a8c796b82c74359a07af2abfa975708749"
+  "systemHash": "fd30d2d5f925b8abd69bfb27bb2fbfa341e85cc01c0ba16882108bbe5ad47930"
 }
